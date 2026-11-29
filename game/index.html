@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tumbleworks — Gravity Sandbox</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <h1>Tumbleworks</h1>
+    <p class="tagline">A gravity sandbox — build it, break it, score it</p>
+  </div>
+  <div class="hud" id="hud">
+    <span class="hud-item" id="hud-score">★ 0</span>
+    <span class="hud-item" id="hud-objects">0 parts</span>
+    <span class="hud-item" id="hud-gravity">100%</span>
+    <span class="hud-item" id="hud-scene">Tower Topple</span>
+    <span class="hud-item badge hidden" id="hud-paused">PAUSED</span>
+    <span class="hud-item badge hidden" id="hud-slowmo">SLOW-MO</span>
+  </div>
+</header>
+
+<main class="stage">
+  <div class="toolbar" id="toolbar" role="toolbar" aria-label="Build tools"></div>
+  <div class="canvas-wrap">
+    <canvas id="game" width="1280" height="720"></canvas>
+    <div class="toast" id="toast" role="status"></div>
+  </div>
+  <p class="hint" id="hud-hint"></p>
+  <section class="controls">
+    <div class="scenes" id="scenes" aria-label="Preset scenes"></div>
+    <div class="gravity-panel" id="gravity-panel" aria-label="Gravity controls"></div>
+  </section>
+  <p class="help">
+    Drag with Grab to fling parts. Keys: 1–6 tools, Space pause, S slow-mo, Z undo,
+    C clear, F flip gravity, G zero gravity, M sound. Roll the golden orb ★ into the
+    ring to score. Everything runs offline — no network, no files but these.
+  </p>
+</main>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

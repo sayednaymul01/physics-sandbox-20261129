@@ -1,0 +1,183 @@
+/* Tumbleworks look — a bright workshop table: cream page, ink text,
+   chunky toolbar buttons, a canvas that fills the width. */
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+  background: #f2ede3;
+  color: #1c2733;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 10px 20px;
+  background: #1c2733;
+  color: #f8f4ea;
+  flex-wrap: wrap;
+}
+
+.brand h1 {
+  margin: 0;
+  font-size: 28px;
+  letter-spacing: 1px;
+}
+
+.brand .tagline {
+  margin: 2px 0 0;
+  font-size: 13px;
+  color: #b8c6d4;
+}
+
+.hud {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.hud-item {
+  background: #2c3a49;
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.hud-item.badge {
+  background: #e74c3c;
+  color: #fff;
+}
+
+.hidden { display: none !important; }
+
+.stage {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 12px 16px 24px;
+}
+
+.toolbar {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.tool-btn {
+  border: 2px solid #1c2733;
+  background: #fff;
+  color: #1c2733;
+  font: bold 14px "Trebuchet MS", Verdana, sans-serif;
+  padding: 8px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 2px 0 #1c2733;
+}
+
+.tool-btn:hover { background: #ffe9a8; }
+
+.tool-btn:active {
+  transform: translateY(2px);
+  box-shadow: none;
+}
+
+.tool-btn.active {
+  background: #ffd640;
+}
+
+.divider {
+  width: 2px;
+  background: #c9bda6;
+  margin: 4px 6px;
+}
+
+.canvas-wrap {
+  position: relative;
+  border: 3px solid #1c2733;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #7ec8f7;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  touch-action: none;
+  cursor: crosshair;
+}
+
+.toast {
+  position: absolute;
+  left: 50%;
+  bottom: 18px;
+  transform: translateX(-50%) translateY(8px);
+  background: rgba(28, 39, 51, 0.92);
+  color: #fff;
+  padding: 9px 16px;
+  border-radius: 999px;
+  font-size: 14px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  white-space: nowrap;
+  max-width: 92%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+.hint {
+  margin: 10px 2px 0;
+  font-size: 15px;
+  font-weight: bold;
+  color: #5d4a1f;
+}
+
+.controls {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+  align-items: center;
+}
+
+.scenes, .gravity-panel {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.gravity-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.gravity-label input[type="range"] {
+  width: 150px;
+  accent-color: #d99a00;
+}
+
+.gravity-value {
+  min-width: 44px;
+  font-weight: bold;
+}
+
+.help {
+  margin: 14px 2px 0;
+  font-size: 13px;
+  color: #5a6a78;
+  line-height: 1.5;
+}
